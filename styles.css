@@ -1,0 +1,21 @@
+.robotImg{
+    width: 3rem;
+    margin-left: 1rem;
+}
+
+.btnPColor{
+    color: aquamarine;
+}
+
+.descripcionTarea{
+    width: 75%;
+    border-radius: 8px;
+}
+
+
+.checkboxTarea{
+    transform: scale(3);
+    margin-left: 2.2rem;
+    position: relative;
+    top: 0.9rem; 
+}
